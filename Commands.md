@@ -24,8 +24,8 @@ Returns your best constructed deck (highest winrate) for the given timeframe:
 Returns your most played deck (highest number of games) for the given timeframe:  
 `Most played deck {timeframe}: "{deckname}", Winrate: {win%} ({win-loss}), Decklist: {url}, Deck Code: {deckcode}`
 
-## !lastreplay
-Returns the last game replay code.
+## !lastgamereplay
+Links to a replay of your last game on HSReplays.net.
 
 ## !hdt
 Returns download link for HDT
