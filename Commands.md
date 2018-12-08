@@ -3,11 +3,6 @@ Returns information about the currently active (selected) deck.
 Arena: `Current arena run ({class}): {win-loss}`  
 Constructed: `Currently using "{deckname}", Winrate: {win%} ({win-loss}), Decklist: {url}, Deck Code: {deckcode}`  
 
-## !alldecks
-Returns a list of decks tagged with "Twitch":  
-`{deckname1}: {url1} - {deckcode}, {deckname2}: {url2} - {deckcode}, ...`  
-To add a deck to this list right-click a deck in HDT and add the "Twitch" tag via "QUICK SET TAG"  
-
 ## !stats {total|week|season|total}
 Returns information about your stats for the given timeframe:  
 `Played {#games} games with {#used decks} decks. Total stats: {win-loss}`  
